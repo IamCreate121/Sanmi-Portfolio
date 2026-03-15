@@ -1,0 +1,88 @@
+body{
+    background-color: darkgray;
+}
+
+.index-page{
+    margin: 30px;
+    padding: 5px;
+    box-sizing:border-box;
+    background-color: antiquewhite;
+    width:auto;
+    height: auto;
+    font-family:Arial, Helvetica, sans-serif;
+    display: block;
+    /**border: solid;**/
+    /**border-radius: 5px;**/
+    /**border-color: rgb(199, 238, 225);**/
+    text-decoration: none;
+    transform: scaleX(100%);
+    animation: backwards;
+}
+
+.img{
+    width:100px;
+    height: auto;
+   /** border: solid rgb(110, 109, 109);
+    border-radius: 50%;
+    border-image: fill;**/
+}
+
+img{
+    width: 100%;
+    height: auto;
+    border-radius: 50%;
+}
+
+.sec-1{
+    display: flex;
+    flex-wrap:nowrap;
+    margin: auto;
+    padding: 0.1px;
+    transition: 5s cubic-bezier(0.215, 0.610, 0.355, 1) ease-in-out;
+}
+
+#name{
+    font-size: 40px;
+}
+
+#title{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#cert{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 10px;
+    font-weight: 200;
+}
+
+#first-sec{
+    margin: 0;
+    font-size:12px;
+    padding: 1%;
+    background-color:orange;
+    width: 35%;
+    height: auto;
+}
+
+#second-sec{
+    margin: 0;
+    font-size:12px;
+    padding: 2.5%;
+    background-color:white;
+    width: 65%;
+    height: auto;
+}
+
+p{
+    text-align: justify;
+    text-wrap:wrap;
+}
+
+.span{
+    width: auto;
+    border: 1px solid;
+    border-color: black;
+}
+
+
+/**/
